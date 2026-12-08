@@ -102,7 +102,7 @@ The sensitivity grid (Reallocation sheet) shows the move stays positive even if 
 
 ```
 ad-campaign-analysis/
-├── Ad_Campaign_Analysis_v2.xlsx
+├── Ad_Campaign_Analysis.xlsx
 ├── data/
 │   ├── ad_campaign_raw_messy.csv
 │   └── ad_campaign_clean.csv
@@ -121,4 +121,4 @@ ad-campaign-analysis/
 
 ## Author
 
-**Shruti Dongare** | [LinkedIn](https://linkedin.com/in/your-profile) | dongareshruti669@gmail.com
+**Shruti Dongare** | [LinkedIn](https://www.linkedin.com/in/shruti-dongare-3480a4367/) | dongareshruti669@gmail.com
