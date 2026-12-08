@@ -121,4 +121,4 @@ ad-campaign-analysis/
 
 ## Author
 
-**Your Name** | [LinkedIn](https://linkedin.com/in/your-profile) | your.email@example.com
+**Shruti Dongare** | [LinkedIn](https://linkedin.com/in/your-profile) | dongareshruti669@gmail.com
